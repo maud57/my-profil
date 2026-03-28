@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maud Profile</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <h1>Hello, I'm Maud 👋</h1>
+      <img src="imagies/photomoi.jpg" alt="Maud profile" width="100">
+
+      <p>
+        I am a dynamic and curious person who enjoys discovering new things, challenging myself, and making the most out of every opportunity.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🎿 Ski</h2>
+      <p>
+        I love skiing, especially in the 3 Valleys, one of the most beautiful ski areas in the world.
+      </p>
+      <a href="https://www.les3vallees.com" target="_blank">Discover</a>
+    </div>
+
+    <div class="card">
+      <h2>🏃 Running</h2>
+      <p>
+        I enjoy running because it helps me relax, clear my mind, and stay active.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>❤️ Lifestyle</h2>
+      <p>
+        I enjoy the finer things in life: good food, meaningful moments, and spending time with my friends.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🌍 My Project</h2>
+      <p>
+        My goal is to work internationally, travel the world, discover new cultures, and build a global career.
+      </p>
+    </div>
+
+  </div>
+  <div class="card">
+  <h2>📱 Follow me</h2>
+  <a href="https://www.linkedin.com/in/maud-ruiz-753358381" target="_blank">
+    My LinkedIn
+  </a>
+  <br><br>
+ 
+</div>
+
+</body>
+</html>
